@@ -10,6 +10,7 @@ import PaymentGateway from "@/components/PaymentGateway/PaymentGateway";
 import { Suspense } from 'react';
 import CaseStudy from "../components/CaseStudy/CaseStudy";
 import PaymentGateWayTwo from "@/components/PaymentGatewayTwo/PaymentGateWayTwo";
+import FormRequest from "@/components/FormRequest/FormRequest";
 
 
 
@@ -37,6 +38,7 @@ export default function Home() {
         <PaymentGateway />
         <CaseStudy/>
         <PaymentGateWayTwo/>
+        <FormRequest/>
 
       </main>
 
