@@ -7,7 +7,8 @@ const ServiceItem = ({ data, number }) => {
             {/* <div className='service-item p-8 bg-white rounded-lg border border-gray-200 hover:shadow-lg transition-shadow duration-300'> */}
 
 
-            <Link className='service-item-main h-full' href={"/"}>
+            <Link className='service-item-main h-full' href={"/service/service-details/[slug]"}
+            as={`/service/service-details/${data.title.toLowerCase().replace(/ /g,'-')}`}>
                 <div className='heading flex items-center justify-between'>
                     <i className={`${data.icon} text-blue md:text-6xl text-5xl`}></i>
                     <div className='number heading3 text-placehover text-slate-400'>
