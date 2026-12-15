@@ -60,7 +60,7 @@ const Menu = () => {
 
                             </li>
                             <li className={`nav-item h-full flex items-center justify-center home ${pathname === '/contuct-us' ? 'active' : ''}`}>
-                                <Link className='nav-link text-title flex items-center gap-1' href="/contuct">
+                                <Link className='nav-link text-title flex items-center gap-1' href="/contact">
                                     <span>Contact Us</span>
                                 </Link>
 
